@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "name": "Presenter",
+      "path": "case-workspace/presenter"
+    }
+  ],
+  "settings": {
+    "editor.fontSize": 20,
+    "terminal.integrated.fontSize": 18,
+    "editor.minimap.enabled": false,
+    "editor.wordWrap": "on",
+    "files.autoSave": "off",
+    "git.autofetch": false,
+    "git.enableSmartCommit": false,
+    "git.confirmSync": true,
+    "terminal.integrated.cwd": "${workspaceFolder}"
+  }
+}
