@@ -1,0 +1,6 @@
+case-workspace/
+.demo-archive.*/
+.setup.*/
+.DS_Store
+.env
+.env.*
